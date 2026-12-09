@@ -10,6 +10,7 @@
 - Added Gemini API list prices to Google AI Ultra models, so plan usage shows its pay-as-you-go equivalent cost
 - Added Nano Banana 3 (`google/gemini-nano-banana-3`, `openrouter/google/gemini-nano-banana-3`) and an Antigravity CLI image model (`antigravity-cli/gemini-nano-banana-3`)
 - Added Google Search grounding to Google AI Ultra plan models
+- Added the AMD Token Lab provider with DeepSeek V4.1 Flash, DeepSeek V4 Flash, Qwen3.8 27B, Gemma 4 31B, and MiniCPM models. Sign in with `/login amd-tokenlab` or set `AMD_TOKENLAB_API_KEY`
 
 ### Changed
 
